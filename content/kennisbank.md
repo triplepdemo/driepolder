@@ -10,7 +10,7 @@ Dit is de kennisbank voor Pien, de digitale assistent van de fictieve Gemeente D
 - **Gemiddelde van gemeenten:** levertijd, spoedregels, ophalen zonder afspraak, wat meenemen.
 - **Verzonnen voor Driepolder:** adres, telefoonnummer, openingstijden, de naam van het gebouw, de indeling in afdelingen, Polderrein en de termijnen voor meldingen.
 
-Elk hoofdstuk hieronder wordt straks een apart document in de ipster-kennisbank en een pagina op driepolder.tpdemo.nl; de demowebsite bouwen we uit deze teksten. De teksten zijn geschreven zoals een gemeentesite schrijft: u-vorm, kort, per onderwerp.
+Elk hoofdstuk hieronder wordt straks een apart document in de ipster-kennisbank en een pagina op driepolder.tpdemo.nl (voorlopig triplepdemo.github.io/driepolder); de demowebsite bouwen we uit deze teksten. De teksten zijn geschreven zoals een gemeentesite schrijft: u-vorm, kort, per onderwerp.
 
 ## Contact en openingstijden
 
@@ -25,8 +25,8 @@ Burgerzaken van Gemeente Driepolder zit in het Stadhuis, Polderplein 3, 3927 PP 
 | Vrijdag | 8.30 tot 13.00 uur |  |
 | Zaterdag en zondag | gesloten |  |
 
-- **Afspraak maken:** via de website driepolder.tpdemo.nl, telefonisch of via WhatsApp, op elk moment.
-- **Telefoon:** de digitale assistent neemt altijd op, ook ‘s avonds en in het weekend. Medewerkers zijn bereikbaar tijdens de openingstijden hierboven; op dinsdagavond is alleen de balie open, niet de telefoon. Buiten de openingstijden legt de assistent uw vraag vast en hoort u meteen wanneer u wordt teruggebeld.
+- **Afspraak maken:** via de website driepolder.tpdemo.nl (voorlopig triplepdemo.github.io/driepolder), telefonisch of via WhatsApp, op elk moment.
+- **Telefoon:** de digitale assistent neemt altijd op, ook ‘s avonds en in het weekend. Medewerkers zijn bereikbaar tijdens de openingstijden hierboven; op dinsdagavond is alleen de balie open, niet de telefoon. Buiten de openingstijden beantwoordt de assistent gewoon uw vragen. Heeft u een medewerker nodig, dan legt zij uw vraag vast en hoort u meteen wanneer u wordt teruggebeld.
 - **WhatsApp:** altijd bereikbaar, voor dezelfde vragen als aan de telefoon: informatie, een afspraak, een melding of de status van een aanvraag.
 - **Betalen:** aan de balie met pin.
 
@@ -93,7 +93,7 @@ Voor deze onderwerpen bent u bij een andere organisatie aan het goede adres.
 | Onderwerp | Waar u terechtkunt | Hoe |
 | --- | --- | --- |
 | Afvalkalender, grofvuil, afvalpas, kapotte of extra container | Polderrein, het afvalbedrijf van de gemeente | Via de website van Polderrein; telefonisch verbindt de assistent u tijdens kantoortijden door. Zie Afval: Polderrein |
-| Rijbewijs online verlengen | RDW | Op de website van de RDW, met DigiD; de assistent kan de link via WhatsApp sturen |
+| Rijbewijs online verlengen | RDW | Op de website van de RDW, met DigiD; de assistent stuurt via WhatsApp de link naar onze pagina Rijbewijs verlengen, met daarop de link naar de RDW |
 | Overlast, of iets wat de politie moet weten | Politie | 0900-8844; bij levensgevaar 112 |
 | Stank, geluid of andere milieuklachten | Meldpunt milieuklachten van de omgevingsdienst | Ook buiten openingstijden; de assistent verbindt door |
 | Riool, wateroverlast, gevaarlijke straatverlichting | Storingsdienst Openbare Ruimte | Ook buiten openingstijden; de assistent verbindt door |
@@ -103,7 +103,7 @@ Polderrein is een verzonnen bedrijf voor deze demo. Belastingen regelt Driepolde
 
 ## Afspraak maken, verzetten of afzeggen
 
-Voor een aanvraag van een paspoort, ID-kaart of rijbewijs maakt u een afspraak bij Burgerzaken. Dat kan via driepolder.tpdemo.nl, telefonisch of via WhatsApp; de digitale assistent kijkt dan direct in de agenda en boekt een tijd die u uitkomt, ook ‘s avonds en in het weekend.
+Voor een aanvraag van een paspoort, ID-kaart of rijbewijs maakt u een afspraak bij Burgerzaken. Dat kan via driepolder.tpdemo.nl (voorlopig triplepdemo.github.io/driepolder), telefonisch of via WhatsApp; de digitale assistent kijkt dan direct in de agenda en boekt een tijd die u uitkomt, ook ‘s avonds en in het weekend.
 
 - **Verzetten of afzeggen:** zeg het tegen de digitale assistent. Zij legt het vast en een medewerker belt u terug om een nieuwe tijd af te spreken. Wanneer dat is, hoort u meteen.
 - **Bent u te laat of komt u niet,** zeg de afspraak dan af. Dan kan iemand anders uw plek gebruiken.
@@ -131,7 +131,7 @@ In elke brief van de gemeente staan de naam van de medewerker die uw zaak behand
 Bent u het niet eens met een besluit van de gemeente, dan kunt u bezwaar maken.
 
 - **Termijn:** binnen 6 weken na de datum van het besluit. Voor de WOZ-waarde en de gemeentelijke belastingen: binnen 6 weken na de datum van de aanslag.
-- **Hoe:** online met DigiD via driepolder.tpdemo.nl, of met een brief. Vermeld uw naam en adres, de datum, het besluit waar het om gaat, waarom u het er niet mee eens bent, en uw handtekening.
+- **Hoe:** online met DigiD via driepolder.tpdemo.nl (voorlopig triplepdemo.github.io/driepolder), of met een brief. Vermeld uw naam en adres, de datum, het besluit waar het om gaat, waarom u het er niet mee eens bent, en uw handtekening.
 - **Kosten:** bezwaar maken is gratis.
 - **Haast?** Lukt het niet binnen 6 weken om alles op te schrijven, stuur dan toch op tijd een kort bezwaar en vul het later aan.
 
@@ -172,7 +172,7 @@ Telefonisch verbindt de digitale assistent u tijdens kantoortijden door met Pold
 Gaat u verhuizen naar of binnen Driepolder, geef dat dan door aan de gemeente.
 
 - **Wanneer:** vanaf 4 weken voor uw verhuizing tot uiterlijk 5 dagen erna.
-- **Hoe:** online met DigiD via driepolder.tpdemo.nl. Doet u het voor uw hele gezin, dan kan dat in één keer.
+- **Hoe:** online met DigiD via driepolder.tpdemo.nl (voorlopig triplepdemo.github.io/driepolder). Doet u het voor uw hele gezin, dan kan dat in één keer.
 - **Zonder DigiD:** met het verhuisformulier op de website, of aan de balie op afspraak. Neem een geldig identiteitsbewijs mee.
 - **Gaat u inwonen bij iemand,** dan heeft u schriftelijke toestemming van de hoofdbewoner nodig, met een kopie van diens identiteitsbewijs.
 - **Verhuist u naar een andere gemeente,** dan geeft u de verhuizing door aan die nieuwe gemeente.
@@ -281,10 +281,10 @@ Kwijt in het buitenland? Neem dan contact op met de Nederlandse ambassade of het
 
 Hebt u snel een nieuw document nodig? Dan kunt u een spoedaanvraag doen, tegen een toeslag. Maak hiervoor telefonisch een spoedafspraak.
 
-| Document | Aanvraag vóór 14.00 uur | Toeslag 2026 |
-| --- | --- | --- |
-| Paspoort of ID-kaart | Ophalen de volgende werkdag na 13.00 uur | € 60,30 |
-| Rijbewijs | Uiterlijk na 2 werkdagen klaar | € 39,65 |
+| Document | Aanvraag vóór 14.00 uur | Toeslag 2026 (geldend) | Vanaf 1 januari 2027 |
+| --- | --- | --- | --- |
+| Paspoort of ID-kaart | Ophalen de volgende werkdag na 13.00 uur | € 60,30 | € 61,70 |
+| Rijbewijs | Uiterlijk na 2 werkdagen klaar | € 39,65 | € 39,65 |
 
 - Is uw oude document kwijt of gestolen, dan is spoed niet altijd mogelijk.
 - Rond de feestdagen kan het langer duren.
@@ -366,6 +366,41 @@ Bent u uw rijbewijs kwijt of is het gestolen? Dan meldt u dat en vraagt u een ni
 4. Na 5 werkdagen kunt u het nieuwe rijbewijs ophalen.
 
 Tot u uw nieuwe rijbewijs hebt, mag u niet rijden. Bij een vermissing is een spoedaanvraag niet altijd mogelijk. De kosten zijn gelijk aan een gewoon rijbewijs.
+
+## Checklist rijbewijs verlengen
+
+Deze checklist stuurt de digitale assistent als PDF via WhatsApp.
+
+**Online bij de RDW**
+
+- Uw rijbewijs is afgegeven op of na 1 oktober 2006 en niet als kwijt of gestolen gemeld.
+- U staat ingeschreven in Driepolder.
+- U hebt de DigiD-app met ID-check.
+- Digitale pasfoto gemaakt bij een fotograaf of fotocabine die door de RDW is erkend; de aanvraagcode is 6 maanden geldig.
+- Aangevraagd en betaald op de website van de RDW.
+- Na 2 werkdagen ophalen aan de balie, zonder afspraak. Neem uw oude rijbewijs mee.
+
+**Aan de balie**
+
+- Afspraak gemaakt bij Burgerzaken.
+- Meenemen: uw oude rijbewijs, een geldig identiteitsbewijs en één kleurenpasfoto die voldoet aan de pasfoto-eisen.
+- Betalen met pin.
+- Na 5 werkdagen ophalen, zonder afspraak.
+
+**Bent u 75 jaar of ouder?** Vul ongeveer 4 maanden voor de einddatum de Gezondheidsverklaring in bij het CBR. De kosten staan bij Tarieven.
+
+## Checklist paspoort aanvragen
+
+Deze checklist stuurt de digitale assistent als PDF via WhatsApp.
+
+- Afspraak gemaakt bij Burgerzaken.
+- Alle paspoorten en ID-kaarten die u hebt, ook als ze verlopen zijn.
+- Eén kleurenpasfoto die voldoet aan de pasfoto-eisen en niet ouder is dan 6 maanden; twee als u ook een ID-kaart aanvraagt.
+- Betalen met pin.
+- Voor een kind: het kind zelf, en de toestemming van de ouders met gezag; zie Paspoort en ID-kaart voor kinderen.
+- Ophalen na ongeveer 5 werkdagen, zonder afspraak, tijdens de openingstijden van de balie overdag. Neem een geldig identiteitsbewijs mee, en uw oude paspoort als u dat nog hebt.
+
+De kosten staan bij Tarieven.
 
 ## Bronnen
 
