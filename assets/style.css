@@ -1,0 +1,111 @@
+/* Gemeente Driepolder — demowebsite
+   Kleuren afgeleid van de Triple P-decks (Demodagen en BsOB). */
+:root {
+  --groen: #3b6200;        /* hoofdkleur, links en knoppen */
+  --groen-mid: #6ba100;    /* iconen, balken */
+  --groen-licht: #eef6dc;  /* vlakken */
+  --groen-zacht: #f6faec;
+  --donker: #2b3a1f;       /* tekst */
+  --paars: #7c2e88;        /* Pien */
+  --paars-licht: #f3e9f5;
+  --grijs: #e7edf0;
+  --rand: #d5e3b8;
+  --radius: 16px;
+  --breed: 1120px;
+  font-size: 100%;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: Inter, Aptos, "Segoe UI", system-ui, -apple-system, sans-serif;
+  color: var(--donker);
+  background: #fff;
+  line-height: 1.6;
+  font-size: 1.0625rem;
+}
+
+a { color: var(--groen); text-underline-offset: 3px; }
+a:hover { color: var(--paars); }
+:focus-visible { outline: 3px solid var(--paars); outline-offset: 2px; border-radius: 4px; }
+
+.skip { position: absolute; left: -9999px; }
+.skip:focus { left: 1rem; top: 1rem; background: #fff; padding: .5rem 1rem; z-index: 10; }
+
+.wrap { max-width: var(--breed); margin: 0 auto; padding: 0 1.25rem; }
+
+/* Kop */
+.site-header { border-bottom: 1px solid var(--grijs); background: #fff; }
+.site-header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 84px; flex-wrap: wrap; }
+.logo { display: flex; align-items: center; gap: .75rem; text-decoration: none; color: var(--donker); }
+.logo svg { width: 44px; height: 44px; flex: none; }
+.logo span { font-weight: 700; font-size: 1.25rem; line-height: 1.1; }
+.logo small { display: block; font-weight: 400; font-size: .8rem; color: var(--groen); letter-spacing: .04em; text-transform: uppercase; }
+.site-nav ul { list-style: none; margin: 0; padding: 0; display: flex; gap: 1.5rem; flex-wrap: wrap; }
+.site-nav a { text-decoration: none; font-weight: 600; color: var(--donker); }
+.site-nav a:hover, .site-nav a[aria-current] { color: var(--groen); border-bottom: 3px solid var(--groen-mid); }
+
+/* Held op de home */
+.hero { background: linear-gradient(120deg, var(--groen-licht), #fff 70%); padding: 3rem 0 3.5rem; }
+.hero .wrap { display: grid; grid-template-columns: 1.4fr 1fr; gap: 2rem; align-items: center; }
+.hero h1 { font-size: clamp(2rem, 4vw, 2.9rem); line-height: 1.15; margin: 0 0 .75rem; color: var(--groen); }
+.hero p { font-size: 1.2rem; margin: 0; max-width: 34em; }
+
+/* Pien */
+.pien { background: var(--paars); color: #fff; border-radius: var(--radius); padding: 1.5rem 1.75rem; }
+.pien h2, .pien h3 { margin: 0 0 .5rem; color: #fff; font-size: 1.3rem; }
+.pien p { margin: 0 0 .75rem; font-size: 1rem; }
+.pien .kanalen { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: 1rem; }
+.pien .knop { background: #fff; color: var(--paars); }
+.pien .knop:hover { background: var(--paars-licht); color: var(--paars); }
+
+.knop { display: inline-block; background: var(--groen); color: #fff; padding: .6rem 1.1rem; border-radius: 999px; font-weight: 600; text-decoration: none; }
+.knop:hover { background: var(--donker); color: #fff; }
+
+/* Tegels */
+.sectie { padding: 2.5rem 0; }
+.sectie h2 { font-size: 1.6rem; margin: 0 0 1.25rem; }
+.tegels { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 1rem; }
+.tegels a { display: flex; flex-direction: column; gap: .6rem; height: 100%; padding: 1.25rem; border-radius: var(--radius); background: var(--groen-zacht); border: 1px solid var(--rand); text-decoration: none; color: var(--donker); transition: transform .15s, box-shadow .15s; }
+.tegels a:hover { transform: translateY(-2px); box-shadow: 0 6px 18px rgba(43,58,31,.12); color: var(--donker); }
+.tegels strong { font-size: 1.1rem; color: var(--groen); }
+.tegels span { font-size: .95rem; }
+.icoon { width: 48px; height: 48px; border-radius: 50%; background: var(--groen-mid); display: grid; place-items: center; }
+.icoon svg { width: 26px; height: 26px; fill: none; stroke: #fff; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+
+.twee { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+.kaart { background: var(--grijs); border-radius: var(--radius); padding: 1.5rem 1.75rem; }
+.kaart h2 { font-size: 1.3rem; margin-top: 0; }
+.kaart.nood { background: #fff4e5; border-left: 6px solid #e97132; }
+
+/* Inhoudspagina */
+.kruimel { font-size: .9rem; padding: 1rem 0 0; }
+.kruimel ol { list-style: none; margin: 0; padding: 0; display: flex; gap: .5rem; flex-wrap: wrap; }
+.kruimel li + li::before { content: "›"; margin-right: .5rem; color: #6b7a5e; }
+.pagina { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 2.5rem; padding: 1.5rem 0 3rem; }
+.inhoud h1 { color: var(--groen); font-size: clamp(1.8rem, 3.2vw, 2.4rem); line-height: 1.2; margin: .5rem 0 1rem; }
+.inhoud h2 { font-size: 1.35rem; margin: 2rem 0 .5rem; }
+.inhoud p, .inhoud li { max-width: 42em; }
+.inhoud li { margin: .3rem 0; }
+.inhoud table { border-collapse: collapse; width: 100%; margin: 1rem 0 1.5rem; font-size: .97rem; }
+.inhoud th, .inhoud td { text-align: left; vertical-align: top; padding: .6rem .75rem; border-bottom: 1px solid var(--rand); }
+.inhoud th { background: var(--groen-licht); }
+.tabel-scroll { overflow-x: auto; }
+.zijkant { display: flex; flex-direction: column; gap: 1.25rem; }
+.zieook { background: var(--groen-zacht); border: 1px solid var(--rand); border-radius: var(--radius); padding: 1.25rem 1.5rem; }
+.zieook h2 { font-size: 1.1rem; margin: 0 0 .5rem; }
+.zieook ul { margin: 0; padding-left: 1.1rem; }
+
+/* Voet */
+.site-footer { background: var(--groen-mid); color: #fff; margin-top: 2rem; }
+.site-footer .wrap { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; padding: 2.25rem 1.25rem; }
+.site-footer h2 { font-size: 1.05rem; margin: 0 0 .5rem; }
+.site-footer p { margin: 0; font-size: .95rem; }
+.site-footer a { color: #fff; }
+.demo-balk { background: var(--donker); color: #fff; font-size: .85rem; }
+.demo-balk .wrap { padding: .75rem 1.25rem; }
+
+@media (max-width: 860px) {
+  .hero .wrap, .pagina, .twee, .site-footer .wrap { grid-template-columns: 1fr; }
+}
