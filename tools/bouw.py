@@ -41,6 +41,10 @@ SLUGS = {
 }
 # Verwijzingen in de tekst ("zie Tarieven") die een link worden.
 ALIASSEN = {"Doorverwijzen": "andere-organisaties"}
+# Woorden die een link naar een echte, openbare website worden.
+EXTERN = {
+    "website van de RDW": "https://www.rdw.nl/het-rijbewijs/aanvragen-of-verlengen/rijbewijs-online-verlengen",
+}
 
 # Zinnen met deze woorden zijn bedoeld voor ons of voor Pien, niet voor inwoners.
 INTERN = [
@@ -120,6 +124,8 @@ def inline(tekst, titels, eigen):
         a = html.escape(alias, quote=False)
         t = re.sub(r"(\b[Zz]ie |\bbij )(" + re.escape(a) + r")(?![\w-])",
                    lambda m: f'{m.group(1)}<a href="{doel}.html">{m.group(2)}</a>', t, count=1)
+    for woorden, url in EXTERN.items():
+        t = t.replace(woorden, f'<a href="{url}">{woorden}</a>')
     t = re.sub(r"\[([^\]]+)\]\(([^)]+)\)", r'<a href="\2">\1</a>', t)
     t = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", t)
     return t
