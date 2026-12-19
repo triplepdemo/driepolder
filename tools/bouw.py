@@ -10,6 +10,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 BRON = ROOT / "content" / "kennisbank.md"
+# Versie van de stylesheet in de link, zodat browsers na een wijziging niet de oude versie tonen.
+CSS_VERSIE = __import__("hashlib").md5((ROOT / "assets" / "style.css").read_bytes()).hexdigest()[:8]
 
 TELEFOON = "Nummer volgt"  # invullen zodra het Driepolder-nummer bekend is
 EMAIL = "driepolder@tpdemo.nl"
@@ -205,7 +207,7 @@ def pagina(titel, eigen, inhoud, zijkant="", kruimel=True):
 <title>{html.escape(titel)} | Gemeente Driepolder</title>
 <meta name="description" content="Gemeente Driepolder is een fictieve gemeente voor een demonstratie.">
 <meta name="robots" content="noindex">
-<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/style.css?v={CSS_VERSIE}">
 </head>
 <body>
 <a class="skip" href="#inhoud">Naar de inhoud</a>
