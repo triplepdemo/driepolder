@@ -42,7 +42,7 @@ a:hover { color: var(--paars); }
 .demo-top a:hover { color: var(--groen-licht); }
 
 /* Kop */
-.site-header { border-bottom: 1px solid var(--grijs); background: #fff; }
+.site-header { border-bottom: 1px solid var(--rand); background: var(--groen-licht); }
 .site-header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 84px; flex-wrap: wrap; }
 .logo { display: flex; align-items: center; gap: .75rem; text-decoration: none; color: var(--donker); }
 .logo svg { width: 44px; height: 44px; flex: none; }
@@ -53,7 +53,7 @@ a:hover { color: var(--paars); }
 .site-nav a:hover, .site-nav a[aria-current] { color: var(--groen); border-bottom: 3px solid var(--groen-mid); }
 
 /* Held op de home */
-.hero { background: linear-gradient(120deg, var(--groen-licht), #fff 70%); padding: 3rem 0 3.5rem; }
+.hero { background: linear-gradient(120deg, var(--groen-zacht), #fff 70%); padding: 3rem 0 3.5rem; }
 .hero .wrap { display: grid; grid-template-columns: 1.4fr 1fr; gap: 2rem; align-items: center; }
 .hero h1 { font-size: clamp(2rem, 4vw, 2.9rem); line-height: 1.15; margin: 0 0 .75rem; color: var(--groen); }
 .hero p { font-size: 1.2rem; margin: 0; max-width: 34em; }
@@ -110,7 +110,7 @@ a:hover { color: var(--paars); }
 .site-footer p { margin: 0; font-size: .95rem; }
 .site-footer a { color: #fff; }
 .demo-balk { background: var(--donker); color: #fff; font-size: .85rem; }
-.demo-balk .wrap { padding: .75rem 1.25rem; }
+.site-footer .demo-balk .wrap { display: block; padding: .75rem 1.25rem; }
 
 @media (max-width: 860px) {
   .hero .wrap, .pagina, .twee, .site-footer .wrap { grid-template-columns: 1fr; }
