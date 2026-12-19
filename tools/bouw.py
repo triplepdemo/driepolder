@@ -209,6 +209,7 @@ def pagina(titel, eigen, inhoud, zijkant="", kruimel=True):
 </head>
 <body>
 <a class="skip" href="#inhoud">Naar de inhoud</a>
+<div class="demo-top"><div class="wrap">Demonstratieomgeving van <a href="https://www.triple-p.nl">Triple P</a> · Gemeente Driepolder is een fictieve gemeente</div></div>
 <header class="site-header">
   <div class="wrap">
     <a class="logo" href="index.html">{LOGO}<span>Gemeente Driepolder<small>Samen in de polder</small></span></a>

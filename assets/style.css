@@ -35,6 +35,12 @@ a:hover { color: var(--paars); }
 
 .wrap { max-width: var(--breed); margin: 0 auto; padding: 0 1.25rem; }
 
+/* Demobalk boven de kop */
+.demo-top { background: var(--donker); color: #fff; font-size: .85rem; }
+.demo-top .wrap { padding: .4rem 1.25rem; }
+.demo-top a { color: #fff; font-weight: 600; }
+.demo-top a:hover { color: var(--groen-licht); }
+
 /* Kop */
 .site-header { border-bottom: 1px solid var(--grijs); background: #fff; }
 .site-header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 84px; flex-wrap: wrap; }
