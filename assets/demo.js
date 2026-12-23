@@ -52,7 +52,7 @@
   function contact(demo) {
     if (demo.email) document.querySelectorAll("[data-demo-email]").forEach(function (a) {
       a.textContent = demo.email;
-      a.href = "mailto:" + demo.email;
+      a.href = "mailto:" + demo.email + (demo.onderwerp ? "?subject=" + encodeURIComponent(demo.onderwerp) : "");
     });
     if (demo.telefoon) document.querySelectorAll("[data-demo-telefoon]").forEach(function (el) {
       var a = document.createElement("a");

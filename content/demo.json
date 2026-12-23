@@ -2,7 +2,8 @@
  "mitel": {
   "naam": "Mitel",
   "telefoon": "+31850081932",
-  "email": "woerd.duck@tpdemo.nl"
+  "email": "woerd.duck@tpdemo.nl",
+  "onderwerp": "[tpdemo] "
  },
  "elevate": {
   "naam": "Elevate",
