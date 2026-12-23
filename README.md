@@ -22,7 +22,7 @@ Je kiest per browsertabblad welk KCC achter de website zit. De chat, het e-maila
 Instellen:
 
 1. Plak het chatscript van de leverancier in `content/chat/<demo>.html`.
-2. Zet telefoonnummer en e-mailadres in `content/demo.json`. Leeg betekent: het algemene adres of nummer blijft staan. De nummers en adressen zijn leidend in het fundament van de demo-omgeving (`ingangen.js`).
+2. Zet telefoonnummer en e-mailadres in `content/demo.json`. Leeg betekent: het algemene adres of nummer blijft staan. Het algemene e-mailadres is `EMAIL` in `tools/bouw.py` (nu hetzelfde als dat van Teams met Voca) en staat ook in `content/kennisbank.md`. De nummers en adressen zijn leidend in het fundament van de demo-omgeving (`ingangen.js`).
 3. Draai `python tools/bouw.py`, test lokaal met `python -m http.server`, commit en push.
 
 Deze repository en de website zijn openbaar. Zet er nooit geheime sleutels, tokens of wachtwoorden in.

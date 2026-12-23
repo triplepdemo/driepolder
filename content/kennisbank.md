@@ -14,7 +14,7 @@ Elk hoofdstuk hieronder wordt straks een apart document in de ipster-kennisbank 
 
 ## Contact en openingstijden
 
-Burgerzaken van Gemeente Driepolder zit in het Stadhuis, Polderplein 3, 3927 PP Driepolder. Voor een aanvraag maakt u altijd een afspraak; een document ophalen kan zonder afspraak. U kunt de gemeente ook mailen via driepolder@tpdemo.nl.
+Burgerzaken van Gemeente Driepolder zit in het Stadhuis, Polderplein 3, 3927 PP Driepolder. Voor een aanvraag maakt u altijd een afspraak; een document ophalen kan zonder afspraak. U kunt de gemeente ook mailen via tpdemo.kcc@tpdemo.nl.
 
 | Dag | Telefoon en balie (medewerkers) | Avondopenstelling |
 | --- | --- | --- |

@@ -19,7 +19,7 @@ def versie(naam):
 CSS_VERSIE = versie("style.css")
 
 TELEFOON = "Nummer volgt"  # invullen zodra het Driepolder-nummer bekend is
-EMAIL = "driepolder@tpdemo.nl"
+EMAIL = "tpdemo.kcc@tpdemo.nl"  # standaardadres, als er geen demo is gekozen
 # De demokeuze (assets/demo.js) vervangt dit adres als er voor de gekozen demo een eigen adres is.
 MAILLINK = f'<a data-demo-email href="mailto:{EMAIL}">{EMAIL}</a>'
 
