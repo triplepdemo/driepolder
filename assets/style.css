@@ -115,3 +115,8 @@ a:hover { color: var(--paars); }
 @media (max-width: 860px) {
   .hero .wrap, .pagina, .twee, .site-footer .wrap { grid-template-columns: 1fr; }
 }
+
+/* Demokeuze in de demobalk */
+.demo-top .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .25rem 1rem; }
+.demo-keuze select { font: inherit; color: #fff; background: var(--donker); border: 1px solid #8fa07f; border-radius: 6px; padding: .1rem .35rem; }
+.demo-keuze select:focus-visible { outline-color: #fff; }

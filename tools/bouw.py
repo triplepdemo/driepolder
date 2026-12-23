@@ -5,16 +5,41 @@ Elk hoofdstuk (## ...) uit de kennisbank wordt een pagina. De site en Pien
 gebruiken zo dezelfde teksten. Geen extra pakketten nodig.
 """
 import html
+import json
 import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 BRON = ROOT / "content" / "kennisbank.md"
 # Versie van de stylesheet in de link, zodat browsers na een wijziging niet de oude versie tonen.
-CSS_VERSIE = __import__("hashlib").md5((ROOT / "assets" / "style.css").read_bytes()).hexdigest()[:8]
+def versie(naam):
+    return __import__("hashlib").md5((ROOT / "assets" / naam).read_bytes()).hexdigest()[:8]
+
+
+CSS_VERSIE = versie("style.css")
 
 TELEFOON = "Nummer volgt"  # invullen zodra het Driepolder-nummer bekend is
 EMAIL = "driepolder@tpdemo.nl"
+# De demokeuze (assets/demo.js) vervangt dit adres als er voor de gekozen demo een eigen adres is.
+MAILLINK = f'<a data-demo-email href="mailto:{EMAIL}">{EMAIL}</a>'
+
+
+
+def demo_config():
+    """Maakt assets/demo-config.js uit content/demo.json en de chatscripts in content/chat/."""
+    demos = json.loads((ROOT / "content" / "demo.json").read_text(encoding="utf-8"))
+    for sleutel, demo in demos.items():
+        code = (ROOT / "content" / "chat" / f"{sleutel}.html").read_text(encoding="utf-8")
+        demo["chat"] = re.sub(r"<!--.*?-->", "", code, flags=re.S).strip()
+        if "document.write" in demo["chat"]:
+            print(f"Let op: het chatscript van {sleutel} gebruikt document.write; dat werkt niet met de demokeuze.")
+    js = ("/* Gemaakt door tools/bouw.py uit content/demo.json en content/chat/. Niet met de hand aanpassen. */\n"
+          "window.DRIEPOLDER_DEMOS = " + json.dumps(demos, ensure_ascii=False, indent=1) + ";\n")
+    (ROOT / "assets" / "demo-config.js").write_text(js, encoding="utf-8")
+    return demos
+
+
+DEMOS = demo_config()
 
 # Hoofdstukken die niet op de site komen (intern).
 OVERSLAAN = {"Over deze kennisbank", "Bronnen"}
@@ -130,7 +155,7 @@ def inline(tekst, titels, eigen):
         t = t.replace(woorden, f'<a href="{url}">{woorden}</a>')
     t = re.sub(r"\[([^\]]+)\]\(([^)]+)\)", r'<a href="\2">\1</a>', t)
     t = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", t)
-    return t
+    return t.replace(EMAIL, MAILLINK)
 
 
 def blokken(regels, titels, eigen):
@@ -211,7 +236,7 @@ def pagina(titel, eigen, inhoud, zijkant="", kruimel=True):
 </head>
 <body>
 <a class="skip" href="#inhoud">Naar de inhoud</a>
-<div class="demo-top"><div class="wrap">Demonstratieomgeving van <a href="https://www.triple-p.nl">Triple P</a> · Gemeente Driepolder is een fictieve gemeente</div></div>
+<div class="demo-top"><div class="wrap"><span>Demonstratieomgeving van <a href="https://www.triple-p.nl">Triple P</a> · Gemeente Driepolder is een fictieve gemeente</span></div></div>
 <header class="site-header">
   <div class="wrap">
     <a class="logo" href="index.html">{LOGO}<span>Gemeente Driepolder<small>Samen in de polder</small></span></a>
@@ -225,11 +250,13 @@ def pagina(titel, eigen, inhoud, zijkant="", kruimel=True):
 <footer class="site-footer">
   <div class="wrap">
     <div><h2>Bezoekadres</h2><p>Stadhuis<br>Polderplein 3<br>3927 PP Driepolder</p></div>
-    <div><h2>Contact</h2><p>Bellen of WhatsApp: {TELEFOON}<br><a href="mailto:{EMAIL}">{EMAIL}</a><br><a href="hulp-bij-nood.html">Hulp bij nood</a></p></div>
+    <div><h2>Contact</h2><p><span data-demo-telefoon>Bellen of WhatsApp: {TELEFOON}</span><br>{MAILLINK}<br><a href="hulp-bij-nood.html">Hulp bij nood</a></p></div>
     <div><h2>Openingstijden</h2><p>Maandag tot en met donderdag 8.30 tot 17.00 uur<br>Vrijdag 8.30 tot 13.00 uur<br>Pien is altijd bereikbaar</p></div>
   </div>
   <div class="demo-balk"><div class="wrap">Gemeente Driepolder is een fictieve gemeente, gemaakt voor de demonstratie omgeving van <a href="https://www.triple-p.nl">Triple P</a>. Landelijke regels en tarieven volgen Rijksoverheid en RDW.</div></div>
 </footer>
+<script src="assets/demo-config.js?v={versie("demo-config.js")}"></script>
+<script src="assets/demo.js?v={versie("demo.js")}"></script>
 </body>
 </html>
 """

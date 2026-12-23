@@ -1,0 +1,17 @@
+{
+ "mitel": {
+  "naam": "Mitel",
+  "telefoon": "+31850081932",
+  "email": ""
+ },
+ "elevate": {
+  "naam": "Elevate",
+  "telefoon": "+31857994084",
+  "email": ""
+ },
+ "voca": {
+  "naam": "Teams met Voca",
+  "telefoon": "+31852106410",
+  "email": ""
+ }
+}
