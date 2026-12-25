@@ -213,7 +213,7 @@ def blokken(regels, titels, eigen):
 def pien_blok(kop="h2"):
     return f"""<section class="pien" aria-label="Pien, de digitale assistent">
   <{kop}>Vraag het Pien</{kop}>
-  <p>Pien is de digitale assistent van Gemeente Driepolder. Ze beantwoordt uw vraag, maakt een afspraak of verbindt u door met een medewerker. Ook 's avonds en in het weekend.</p>
+  <p>Pien is de digitale assistent van Gemeente Driepolder. Ze beantwoordt uw vraag en maakt een afspraak, ook 's avonds en in het weekend. Is de gemeente open, dan verbindt ze u door met een medewerker. Is de gemeente gesloten, dan legt ze een terugbelverzoek vast.</p>
   <p><strong>Bellen of WhatsApp:</strong> {TELEFOON}</p>
 </section>"""
 

@@ -74,7 +74,7 @@ Gemeente Driepolder heeft zeven afdelingen waar inwoners mee te maken krijgen. H
 
 | Afdeling | Waarvoor | Bereikbaar |
 | --- | --- | --- |
-| Klantcontactcentrum | Algemene vragen, informatie over de gemeente, doorverwijzen | Telefoon, WhatsApp, balie Stadhuis |
+| Klantcontactcentrum | Algemene vragen, informatie over de gemeente, doorverwijzen | Telefoon, WhatsApp, chat, e-mail, balie Stadhuis |
 | Burgerzaken | Paspoort, ID-kaart, rijbewijs, uittreksels, verhuizing doorgeven, geboorte, huwelijk, overlijden | Balie Stadhuis, op afspraak |
 | Belastingen | Gemeentelijke belastingen, WOZ-waarde, bezwaar, kwijtschelding | Telefoon, online |
 | Vergunningen | Omgevingsvergunning (bouwen, verbouwen, kappen), evenementen, horeca | Telefoon, online via het Omgevingsloket |
@@ -183,7 +183,7 @@ Na uw melding krijgt u binnen 5 werkdagen een bevestiging. Soms komt de gemeente
 
 Driepolder rekent de landelijke maximumtarieven, net als de drie gemeenten die we bekeken. Tot en met 31 december 2026 gelden de tarieven van 2026; vanaf 1 januari 2027 gelden de tarieven van 2027.
 
-| Product | 2026 (geldend) | Vanaf 1 januari 2027 |
+| Product | Tot en met 31 december 2026 | Vanaf 1 januari 2027 |
 | --- | --- | --- |
 | Paspoort, 18 jaar of ouder | € 88,65 | € 90,65 |
 | Paspoort, jonger dan 18 | € 67,05 | € 68,55 |
@@ -281,7 +281,7 @@ Kwijt in het buitenland? Neem dan contact op met de Nederlandse ambassade of het
 
 Hebt u snel een nieuw document nodig? Dan kunt u een spoedaanvraag doen, tegen een toeslag. Maak hiervoor telefonisch een spoedafspraak.
 
-| Document | Aanvraag vóór 14.00 uur | Toeslag 2026 (geldend) | Vanaf 1 januari 2027 |
+| Document | Aanvraag vóór 14.00 uur | Toeslag tot en met 31 december 2026 | Vanaf 1 januari 2027 |
 | --- | --- | --- | --- |
 | Paspoort of ID-kaart | Ophalen de volgende werkdag na 13.00 uur | € 60,30 | € 61,70 |
 | Rijbewijs | Uiterlijk na 2 werkdagen klaar | € 39,65 | € 39,65 |
