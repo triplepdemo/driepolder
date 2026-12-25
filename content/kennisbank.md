@@ -84,7 +84,7 @@ Gemeente Driepolder heeft zeven afdelingen waar inwoners mee te maken krijgen. H
 
 Welke afdeling waarvoor is een gangbare indeling van een middelgrote gemeente, niet overgenomen van één bepaalde gemeente. Namen verschillen per gemeente: Burgerzaken heet soms Publiekszaken, en Zorg en Welzijn soms Sociaal Domein.
 
-**Voor Pien:** vragen over paspoort, rijbewijs, adres, openingstijden, afspraken, meldingen, verhuizen, bezwaar, afval en welke afdeling waarvoor beantwoordt Pien zelf met deze kennisbank, en de status van een aanvraag of melding zoekt ze op. Voor alles daarbuiten verbindt ze door naar de afdeling uit deze tabel.
+**Voor Pien:** vragen over paspoort, rijbewijs, adres, openingstijden, afspraken, meldingen, verhuizen, bezwaar, afval en welke afdeling waarvoor beantwoordt Pien zelf met deze kennisbank, en de status van een aanvraag of melding zoekt ze op. Voor alles daarbuiten verbindt ze door naar de afdeling uit deze tabel als de gemeente open is; is de gemeente gesloten of neemt niemand op, dan legt ze een terugbelverzoek vast.
 
 ## Doorverwijzen naar andere organisaties
 
@@ -111,7 +111,7 @@ Voor een aanvraag van een paspoort, ID-kaart of rijbewijs maakt u een afspraak b
 
 ## Hoe staat het met mijn aanvraag?
 
-Bij een aanvraag krijgt u een ontvangstbevestiging met een aanvraagnummer van zes cijfers. Met dat nummer en uw geboortedatum vertelt de digitale assistent u in welke fase uw aanvraag is en wanneer u bericht krijgt. Hebt u het nummer niet bij de hand, dan kan het ook met uw naam, geboortedatum, postcode en huisnummer. Over de inhoud van een aanvraag of besluit zegt de assistent niets; daarvoor verbindt zij u door met de behandelaar of maakt zij een terugbelafspraak.
+Bij een aanvraag krijgt u een ontvangstbevestiging met een aanvraagnummer van zes cijfers. Met dat nummer en uw geboortedatum vertelt de digitale assistent u in welke fase uw aanvraag is en wanneer u bericht krijgt. Hebt u het nummer niet bij de hand, dan kan het ook met uw naam, geboortedatum, postcode en huisnummer. Over de inhoud van een aanvraag of besluit zegt de assistent niets; is de gemeente open, dan verbindt zij u daarvoor door met de behandelaar. Is de gemeente gesloten of is er niemand vrij, dan legt zij een terugbelverzoek vast.
 
 | Soort aanvraag | Fases | Termijn |
 | --- | --- | --- |
@@ -124,7 +124,7 @@ Vragen over een uitkering, Wmo of jeugdhulp gaan altijd naar een medewerker van 
 
 ## Vragen over een brief
 
-In elke brief van de gemeente staan de naam van de medewerker die uw zaak behandelt en een aanvraagnummer. Vraag de digitale assistent naar die medewerker: is die bereikbaar, dan verbindt zij u door en vertelt ze de medewerker vooraf waar het over gaat. Is die er niet, dan maakt zij een terugbelafspraak en noemt ze het moment waarop u wordt teruggebeld. Bent u de brief kwijt, dan helpt de assistent u met uw naam en geboortedatum verder.
+In elke brief van de gemeente staan de naam van de medewerker die uw zaak behandelt en een aanvraagnummer. Vraag de digitale assistent naar die medewerker. Is de gemeente open en de medewerker bereikbaar, dan verbindt zij u door en vertelt ze de medewerker vooraf waar het over gaat. Is de medewerker er niet, dan verbindt zij u door met het Klantcontactcentrum. Is de gemeente gesloten, of is ook daar niemand vrij, dan legt zij een terugbelverzoek vast en noemt ze het moment waarop u wordt teruggebeld. Bent u de brief kwijt, dan helpt de assistent u met uw naam en geboortedatum verder.
 
 ## Bezwaar maken
 
